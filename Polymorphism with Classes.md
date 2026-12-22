@@ -1,4 +1,4 @@
-# # 🐍 Python OOP: Polymorphism with Classes
+# 🐍 Python OOP: Polymorphism with Classes
 
 ## 🎯 AIM
 
@@ -26,7 +26,39 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+class Beans:
+    def type(self):
+        print("Vegetable")
 
+    def color(self):
+        print("Green")
+
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+
+b = Beans()
+m = Mango()
+
+print("Beans:")
+func(b)
+
+print("Mango:")
+func(m)
+```
 ## Output
+<img width="122" height="167" alt="image" src="https://github.com/user-attachments/assets/538d9cda-51e1-4467-8810-f8942cee2878" />
 
 ## Result
+Thus, the Python program demonstrating polymorphism using the Beans and Mango classes was successfully executed and the output was verified.
